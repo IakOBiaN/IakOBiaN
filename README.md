@@ -37,4 +37,4 @@ For over eight years I have developed simulation software for the statistical me
 
 ## Find me
 
-[LinkedIn](https://www.linkedin.com/in/sergei-akimenko-65869a40b/) · [ORCID](https://orcid.org/0000-0002-3417-5162)
+[LinkedIn](https://www.linkedin.com/in/sergei-akimenko/) · [ORCID](https://orcid.org/0000-0002-3417-5162)
