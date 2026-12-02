@@ -2,7 +2,7 @@
 
 **Computational chemist (PhD) · Research software engineer · Wellington, New Zealand**
 
-Open to research software engineering and scientific computing roles in New Zealand (eligible to work in NZ) - reach out via [LinkedIn](https://www.linkedin.com/in/sergei-akimenko-65869a40b/).
+Open to research software engineering and scientific computing roles in New Zealand (open work visa, no sponsorship needed) - reach out via [LinkedIn](https://www.linkedin.com/in/sergei-akimenko/).
 
 For over eight years I have developed simulation software for the statistical mechanics of adsorption systems, using tensor-network and Monte Carlo methods. I enjoy turning research prototypes into reliable, tested software and collaborating with domain scientists.
 
@@ -11,7 +11,7 @@ For over eight years I have developed simulation software for the statistical me
 - 15+ peer-reviewed publications built on code I wrote or co-developed
 - Principal investigator of a funded research project on tensor-network methods ([tensors.susmost.com](https://tensors.susmost.com/en/))
 - First author of the software paper for SuSMoST ([J. Comput. Chem., 2020](https://doi.org/10.1002/jcc.26370))
-- Open-source packages on PyPI, with CI and test suites
+- Open-source research codes with CI and test suites (SuSMoST is on PyPI)
 
 ## Featured projects
 
@@ -34,6 +34,8 @@ For over eight years I have developed simulation software for the statistical me
 **Methods** - Monte Carlo & tensor-network methods, DFT-informed lattice models
 
 **Tools** - Git, GitHub Actions CI
+
+**AI-assisted development** - Claude Code, ChatGPT/Codex; I set the task and validate the results against physics and published data
 
 ## Find me
 
